@@ -1,7 +1,7 @@
 {
   "dealership": "Go Langley Mitsubishi",
-  "generated_at": "2026-12-10T05:28:43",
-  "vehicle_count": 278,
+  "generated_at": "2026-12-10T06:14:29",
+  "vehicle_count": 265,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1356,17 +1356,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross GT | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
-      "vin": "JA4ATVAA4TZ601745",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/1d02d4051137.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "new",
-      "price": 39323.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Eclipse Cross NOIR S-AWC | 96 MONTH 4.99% / EMPLOYEE DISCOUNT",
       "vin": "JA4ATVAA0TZ606425",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/80d645750c54.html",
@@ -1378,7 +1367,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross SE S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 36 MONTH 1.99% / EMPLOYEE DISCOUNT",
       "vin": "JA4ATVAA8TZ606446",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/ede4a5752a9d.html",
       "year": 2026,
@@ -1389,7 +1378,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross NOIR S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross NOIR S-AWC | 36 MONTH 1.99% / EMPLOYEE DISCOUNT",
       "vin": "JA4ATVAA4TZ612289",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/3d4b38ad9e00.html",
       "year": 2026,
@@ -1419,17 +1408,6 @@
       "model": "Eclipse Cross",
       "condition": "new",
       "price": 26999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 96 MONTH 4.99% | MANAGER'S DEMO",
-      "vin": "JA4ATVAA3TZ605365",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/88ea2b65c14a.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "new",
-      "price": 29999.0,
       "price_currency": "CAD"
     },
     {
@@ -1466,7 +1444,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 36 MONTH 1.99% / EMPLOYEE DISCOUNT",
       "vin": "JA4ATVAA1TZ622889",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/e07fb48ebe97.html",
       "year": 2026,
@@ -1477,7 +1455,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 36 MONTH 1.99% / EMPLOYEE DISCOUNT",
       "vin": "JA4ATVAA5TZ622877",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/cb71f2d279f5.html",
       "year": 2026,
@@ -1488,47 +1466,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross ES | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross ES | S-AWC | 36 MONTH 1.99% | MANAGER'S DEMO",
       "vin": "JA4ATUAA2TZ613936",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/5f97bb7dabad.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "new",
-      "price": 29823.0,
+      "price": 27699.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross ES | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross ES | S-AWC | 36 MONTH 1.99% | MANAGER'S DEMO",
       "vin": "JA4ATUAAXTZ605244",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/8cc79f8dbb20.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "new",
-      "price": 29373.0,
+      "price": 27699.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 96 MONTHS AVAIL. | 1.99% OR $2250 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross SE | S-AWC | 36 MONTH 1.99% | MANAGER'S DEMO",
       "vin": "JA4ATVAA2TZ610766",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/52f11f147c1f.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "new",
-      "price": 33573.0,
+      "price": 30999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Eclipse Cross NOIR S-AWC | MANAGER'S DEMO | $3750 OFF",
+      "name": "2026 Mitsubishi Eclipse Cross NOIR S-AWC | 36 MONTH 1.99% | MANAGER'S DEMO",
       "vin": "JA4ATVAA5TZ604203",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/7b36674e33f0.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "new",
-      "price": 35423.0,
+      "price": 34499.0,
       "price_currency": "CAD"
     },
     {
@@ -1562,6 +1540,17 @@
       "model": "Eclipse Cross",
       "condition": "new",
       "price": 27999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Eclipse Cross ES | S-AWC | 36 MONTH 1.99% / EMPLOYEE DISCOUNT",
+      "vin": "JA4ATUAA2TZ629148",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/f84517b2d7cb.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "condition": "new",
+      "price": 29823.0,
       "price_currency": "CAD"
     },
     {
@@ -1705,17 +1694,6 @@
       "model": "Outlander PHEV",
       "condition": "new",
       "price": 54023.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV GT | S-AWC | PANOROOF | 360 CAM | $6750 OFF",
-      "vin": "JA4T5WA95TZ611618",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/874392815ece.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 56523.0,
       "price_currency": "CAD"
     },
     {
@@ -1961,17 +1939,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander PHEV GT-P | S-AWC | 360 CAM | MASSAGE SEAT | $6250 OFF",
-      "vin": "JA4T5WA95TZ627821",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/9b888d94f7cb.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 57823.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander PHEV ",
       "vin": "JA4T5VA92TZ628662",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/d7fe7f762865.html",
@@ -2039,17 +2006,6 @@
     },
     {
       "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5VA90TZ628675",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/89974b18da43.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 53499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4T5VA98TZ628634",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/7836227b11f5.html",
       "year": 2026,
@@ -2057,28 +2013,6 @@
       "model": "Outlander PHEV",
       "condition": "new",
       "price": 53499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV GT-P | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5WA95TZ618133",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/26eb7ed71b41.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 57899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV GT | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5WA91TZ628786",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c8635b35bbae.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 55799.0,
       "price_currency": "CAD"
     },
     {
@@ -2105,50 +2039,6 @@
     },
     {
       "name": "2026 Mitsubishi Outlander PHEV SE | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5VA92TZ628886",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c6748fc3a61a.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 46373.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV ES S-AWC 3.49% / EMPLOYEE | INC. $2,500 GOV REBATE",
-      "vin": "JA4T5UA9XTZ628760",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/7bc90a439582.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 44999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV ES S-AWC 3.49% / EMPLOYEE | INC. $2,500 GOV REBATE",
-      "vin": "JA4T5UA99TZ628667",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/28b13f56bf3c.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 44999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV ES S-AWC 3.49% / EMPLOYEE | INC. $2,500 GOV REBATE",
-      "vin": "JA4T5UA91TZ628890",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c4bd276fa301.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "new",
-      "price": 44999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV SE | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4T5VA95TZ628705",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/9c6c3145bb48.html",
       "year": 2026,
@@ -2159,47 +2049,146 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5VA94TZ628825",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/4bbe89ac86aa.html",
+      "name": "2026 Mitsubishi Outlander PHEV NOIR | S-AWC | 60 MONTHS 0%",
+      "vin": "JA4T5WA96TZ629092",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/389ac1c5dbaf.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "new",
-      "price": 53399.0,
+      "price": 59223.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5VA92TZ628628",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/e0efaed207e3.html",
+      "name": "2026 Mitsubishi Outlander PHEV ES S-AWC | 84 MONTHS 2.99% | INC. $2,500 GOV REBATE",
+      "vin": "JA4T5UA94TZ629094",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/7516e8fdf295.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "new",
-      "price": 53499.0,
+      "price": 45673.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander PHEV SE | S-AWC | 3.49% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4T5VA9XTZ628747",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/18cc81f871cd.html",
+      "name": "2026 Mitsubishi Outlander PHEV SE | S-AWC | 84 MONTHS 2.99%",
+      "vin": "JA4T5VA97TZ629130",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/6f21329c8ad3.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "new",
-      "price": 46523.0,
+      "price": 48123.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander PHEV ES S-AWC 3.49% / EMPLOYEE | INC. $2,500 GOV REBATE",
-      "vin": "JA4T5UA96TZ629145",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/ef91031abd5e.html",
+      "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 84 MONTHS 2.99%",
+      "vin": "JA4T5VA98TZ629041",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/20c8943a98ee.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "new",
-      "price": 44999.0,
+      "price": 55773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV SEL | S-AWC | 84 MONTHS 2.99%",
+      "vin": "JA4T5VA99TZ629212",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/266528f76425.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 55773.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV SE | S-AWC | 84 MONTHS 2.99%",
+      "vin": "JA4T5VA99TZ628951",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/54e8445001dd.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 48273.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV GT | S-AWC | 60 MONTHS 0% | MANAGER'S DEMO",
+      "vin": "JA4T5WA92TZ610104",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/500ad23da8fd.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 56999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV SEL",
+      "vin": "JA4T5VA93TZ629075",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/17bd721d0633.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 60273.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV GT",
+      "vin": "JA4T5WA90TZ629248",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/25779d35c56d.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 64823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV ES",
+      "vin": "JA4T5UA90TZ629187",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/9a94e26ebd9e.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 52223.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV SEL",
+      "vin": "JA4T5VA9XTZ628909",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/189ceca5ef03.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 60273.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV GT",
+      "vin": "JA4T5WA9XTZ629242",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c18fad119945.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 64823.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mitsubishi Outlander PHEV ES",
+      "vin": "JA4T5UA99TZ628913",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/9e204ef5a05a.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "new",
+      "price": 52673.0,
       "price_currency": "CAD"
     },
     {
@@ -2247,17 +2236,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander GT | S-AWC | PANOROOF | 360 CAM 1.99% / $4750 OFF",
-      "vin": "JA4J4WAB1TZ613668",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/2515b365b45d.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 45323.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander SE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4J4VAB6TZ613496",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/514f4de28bc0.html",
@@ -2302,31 +2280,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander SEL | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB4TZ613920",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/ed3d307a0bfc.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 42299.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander LE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4J4VAB3TZ614444",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/fd6f0deda2c7.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander LE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB8TZ614360",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/3f4bc31ee80b.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "Outlander",
@@ -2343,17 +2299,6 @@
       "model": "Outlander",
       "condition": "new",
       "price": 45499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander GT | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4WAB4TZ615723",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/1a1c4def4d22.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 45099.0,
       "price_currency": "CAD"
     },
     {
@@ -2379,17 +2324,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander LE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB0TZ615292",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/bfba46d816db.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander GT | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4J4WAB8TZ615255",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/1a8616e339f2.html",
@@ -2398,17 +2332,6 @@
       "model": "Outlander",
       "condition": "new",
       "price": 44999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander SE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VABXTZ616319",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/58c0137452b7.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 36499.0,
       "price_currency": "CAD"
     },
     {
@@ -2423,28 +2346,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander SEL | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB2TZ616962",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/02129e8f4fa2.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 42499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander SE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB7TZ616746",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/67cfd3f96c1d.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 36599.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander LE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4J4VAB3TZ616582",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/d45744a70291.html",
@@ -2453,28 +2354,6 @@
       "model": "Outlander",
       "condition": "new",
       "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander LE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VABXTZ618295",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/a305b37acf78.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander SE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB5TZ616874",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/07bff038f0e2.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 36599.0,
       "price_currency": "CAD"
     },
     {
@@ -2497,17 +2376,6 @@
       "model": "Outlander",
       "condition": "new",
       "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander SE | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4VAB5TZ617930",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/dab206cd70dc.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 36399.0,
       "price_currency": "CAD"
     },
     {
@@ -2555,17 +2423,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander GT- P | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
-      "vin": "JA4J4WAB4TZ621800",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/9887d4987fdc.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 45999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi Outlander SEL | S-AWC | 4.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4J4VAB1TZ624552",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/82836275bb0f.html",
@@ -2588,17 +2445,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi Outlander SE | S-AWC | PANOROOF | YAMAHA | 1.99% / $4750 OFF",
-      "vin": "JA4J4VAB8TZ607862",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c6c3a88b3c9e.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "new",
-      "price": 37023.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mitsubishi RVR SEL AWC 84 MONTHS 2.99% / EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4AJVAW4TU600562",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/e691699643d6.html",
@@ -2610,25 +2456,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi RVR SE | AWC | 96 MONTHS AVAIL. | 2.99% OR $1750 OFF",
+      "name": "2026 Mitsubishi RVR SE AWC | EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4AJVAWXTU602946",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/4d6c60e9c3a2.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 29923.0,
+      "price": 29746.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi RVR SEL | AWC | 96 MONTHS AVAIL. | 2.99% OR $1750 OFF",
+      "name": "2026 Mitsubishi RVR SEL | AWC | EMPLOYEE PRICE DISCOUNT",
       "vin": "JA4AJVAW7TU603102",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/ab7024ca7823.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 31973.0,
+      "price": 30999.0,
       "price_currency": "CAD"
     },
     {
@@ -2643,36 +2489,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi RVR ES | AWC | MANAGER'S DEMO | 84 MONTHS 2.99%",
-      "vin": "JA4AJUAU7TU601049",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/4111cc2cf171.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "new",
-      "price": 24499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi RVR ES | AWC | 96 MONTHS AVAIL. | 2.99% OR $1750 OFF",
+      "name": "2026 Mitsubishi RVR ES AWC | MANAGER'S DEMO",
       "vin": "JA4AJUAU6TU601849",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/c7ebb45f862a.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 27773.0,
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mitsubishi RVR SE | AWC | 96 MONTHS AVAIL. | 2.99% OR $1750 OFF",
+      "name": "2026 Mitsubishi RVR SE | AWC | MANAGER'S DEMO",
       "vin": "JA4AJVAW0TU601871",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/772c6fd42056.html",
       "year": 2026,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 29473.0,
+      "price": 27499.0,
       "price_currency": "CAD"
     },
     {
@@ -2772,6 +2607,28 @@
       "model": "Eclipse Sportback EV TECH",
       "condition": "new",
       "price": 56453.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mitsubishi Outlander ES | S-AWC | 7 SEATER | 60 MONTHS 5.89%",
+      "vin": "JA4J4UAB5VZ602471",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/3e002bb07d29.html",
+      "year": 2027,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "new",
+      "price": 38903.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mitsubishi Outlander ES | S-AWC | 7 SEATER | 60 MONTHS 5.89%",
+      "vin": "JA4J4UAB2VZ602377",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/0c0fb7b14300.html",
+      "year": 2027,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "new",
+      "price": 38903.0,
       "price_currency": "CAD"
     },
     {
@@ -2907,36 +2764,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Mitsubishi RVR ES | AWC | 4.99% UP TO 84 MONTHS OR 750 OFF",
+      "name": "2027 Mitsubishi RVR ES AWC | 96 MONTHS 2.99%",
       "vin": "JA4AJUAUXVU602473",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/1d76918de384.html",
       "year": 2027,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 29333.0,
+      "price": 28083.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Mitsubishi RVR ES | AWC | 4.99% UP TO 84 MONTHS OR 750 OFF",
+      "name": "2027 Mitsubishi RVR ES AWC | 96 MONTHS 2.99%",
       "vin": "JA4AJUAU8VU602200",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/2b7b393de55a.html",
       "year": 2027,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 29033.0,
+      "price": 27783.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Mitsubishi RVR ES | AWC | 4.99% UP TO 84 MONTHS OR 750 OFF",
+      "name": "2027 Mitsubishi RVR ES AWC | 96 MONTHS 2.99%",
       "vin": "JA4AJUAU9VU602173",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/new/2ad8bd03a7fe.html",
       "year": 2027,
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "new",
-      "price": 29183.0,
+      "price": 27933.0,
       "price_currency": "CAD"
     },
     {
