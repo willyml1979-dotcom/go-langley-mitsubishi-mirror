@@ -1,51 +1,64 @@
 {
   "dealership": "Go Langley Mitsubishi",
-  "generated_at": "2026-11-18T16:20:07",
-  "vehicle_count": 274,
+  "generated_at": "2026-12-10T05:28:43",
+  "vehicle_count": 278,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2015 Dodge Challenger R/T | V8 HEMI | BC LOCAL | HEATED & VENTED SEATS",
-      "vin": "2C3CDZBT2FH868541",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/fedc0b63fc48.html",
-      "year": 2015,
-      "make": "Dodge",
-      "model": "Challenger",
-      "condition": "used",
-      "price": 22999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Toyota RAV4 LE",
-      "vin": "2T3BFREV7FW323496",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/503a44e3a558.html",
+      "name": "2015 Toyota Tacoma Double Cab 4x4 | V6 | SMALL CLAIM UNDER $2000 CARFAX | BC LOCAL",
+      "vin": "5TFMU4FN4FX030893",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/2923e8959c85.html",
       "year": 2015,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Tacoma Double Cab 4x4",
       "condition": "used",
-      "price": 20999.0,
+      "price": 28188.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 MINI 3 Door John Cooper Works",
+      "name": "2016 MINI 3 Door John Cooper Works | $0 CLAIM CARFAX | 1 OWNER",
       "vin": "WMWXM9C56GT996876",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/12d69cd68620.html",
       "year": 2016,
       "make": "MINI",
       "model": "3 Door John Cooper Works",
       "condition": "used",
-      "price": 17998.0,
+      "price": 16999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Mitsubishi Outlander ES",
-      "vin": "JA4AZ2A30GZ603769",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/94754c93b9ec.html",
-      "year": 2016,
+      "name": "2017 Cadillac XT5 LUXURY | V6 | PANOROOF | LANE KEEP | BOSE SOUND | HEATED STEERING WHEEL | NAVI",
+      "vin": "1GYKNBRS7HZ262075",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/fd090784722c.html",
+      "year": 2017,
+      "make": "Cadillac",
+      "model": "XT5",
+      "condition": "used",
+      "price": 17299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Jeep Grand Cherokee SUMMIT | V6 | AWD | CLEAN CARFAX | BC LOCAL | 1 OWNER",
+      "vin": "1C4RJFJT5HC747975",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/c43f0cdbee23.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 20888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Mitsubishi RVR SE Limited Edition | 4WD | BC LOCAL | 1 OWNER | BACKUP CAM | HEATED SEATS",
+      "vin": "JA4AJ4AW6HZ603550",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/33d659e30f49.html",
+      "year": 2017,
       "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used"
+      "model": "RVR",
+      "condition": "used",
+      "price": 12991.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2018 Chevrolet Tahoe PREMIER | BC LOCAL | SUNROOF | 7 SEATER | NAVI",
@@ -81,14 +94,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mitsubishi Outlander ES PREMIUM | AWC | SUNROOF | 360 CAMERA | BC LOCAL",
-      "vin": "JA4AZ2A37JZ614940",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1cb379bd0fa9.html",
+      "name": "2018 Mitsubishi Eclipse Cross SE | S-AWC | GLASS RECORD CARFAX | BC LOCAL | BACKUP CAM | ANDROID & APPLE",
+      "vin": "JA4AT4AA5JZ618352",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/3a6693166ded.html",
       "year": 2018,
       "make": "Mitsubishi",
-      "model": "Outlander",
+      "model": "Eclipse Cross",
       "condition": "used",
-      "price": 12399.0,
+      "price": 13872.0,
       "price_currency": "CAD"
     },
     {
@@ -103,25 +116,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Dodge Grand Caravan Passenger Van GT | V6 | SMALL CLAIM CARFAX | BC LOCAL | 7 SEATER",
-      "vin": "2C4RDGEG8KR687361",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/3d870dd9dfae.html",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 17431.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Ford Expedition XLT",
+      "name": "2019 Ford Expedition XLT | V6 | 4x4 | GLASS CARFAX | BC LOCAL | 8 SEATS",
       "vin": "1FMJU1JT6KEA18401",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/d7d764c4cfea.html",
       "year": 2019,
       "make": "Ford",
       "model": "Expedition",
       "condition": "used",
-      "price": 36497.0,
+      "price": 34988.0,
       "price_currency": "CAD"
     },
     {
@@ -174,18 +176,18 @@
       "make": "Mitsubishi",
       "model": "Mirage",
       "condition": "used",
-      "price": 9497.0,
+      "price": 8888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Mitsubishi Mirage ES | 1 OWNER | BC LOCAL | GLASS CARFAX",
+      "name": "2019 Mitsubishi Mirage ES | 1 OWNER | BC LOCAL | GLASS RECORD CARFAX",
       "vin": "ML32A3HJ2KH007060",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/9071a64341e6.html",
       "year": 2019,
       "make": "Mitsubishi",
       "model": "Mirage",
       "condition": "used",
-      "price": 13497.0,
+      "price": 12588.0,
       "price_currency": "CAD"
     },
     {
@@ -196,7 +198,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 21497.0,
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -207,7 +209,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 16999.0,
+      "price": 16397.0,
       "price_currency": "CAD"
     },
     {
@@ -222,14 +224,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 3500 Big Horn",
+      "name": "2019 RAM 3500 BIG HORN | 4x4 | BC LOCAL | 400W AC OUTLET | NAVI",
       "vin": "3C63R3DL0KG665124",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/adba3e9bf453.html",
       "year": 2019,
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 42999.0,
+      "price": 42672.0,
       "price_currency": "CAD"
     },
     {
@@ -255,6 +257,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Genesis G70 Sport | AWD | V6 | CLEAN CARFAX | BC LOCAL",
+      "vin": "KMTG74LE9LU040696",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/12dbdafa43ef.html",
+      "year": 2020,
+      "make": "Genesis",
+      "model": "G70",
+      "condition": "used",
+      "price": 27298.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Honda Civic Sedan LX | BC LOCAL | ADAPTIVE CRUISE | LANE KEEP ASSIST",
       "vin": "2HGFC2F5XLH027157",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/406e4f38839e.html",
@@ -274,28 +287,6 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 16697.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Sportage EX PREMIUM | AWD | $0 CLAIM CARFAX | BC LOCAL",
-      "vin": "KNDPNCAC4L7777951",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/af827541aee1.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 15999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Mitsubishi Eclipse Cross ES | S-AWC | HEATED SEATS | BACKUP CAMERA",
-      "vin": "JA4AT3AA9LZ602877",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1d0f70f3de7a.html",
-      "year": 2020,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 15487.0,
       "price_currency": "CAD"
     },
     {
@@ -321,13 +312,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Genesis GV80 Prestige",
-      "vin": "KMUHCESC0MU073024",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/5718f911b3b9.html",
+      "name": "2021 Jeep Wrangler Unlimited Rubicon | V6 | 3.0L ECO DIESEL | 4 X 4 | WARN WINCH | NAVIGATION",
+      "vin": "1C4JJXFM4MW621247",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/cecdc7e41bfa.html",
       "year": 2021,
-      "make": "Genesis",
-      "model": "GV80",
-      "condition": "used"
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 37999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Lexus NX AWD | SUNROOF | BC LOCAL",
+      "vin": "JTJGARDZ4M2260367",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/676ebff36060.html",
+      "year": 2021,
+      "make": "Lexus",
+      "model": "NX AWD",
+      "condition": "used",
+      "price": 29479.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2021 Mazda Mazda3 Sport GS | SMALL CLAIM UNDER $2000 CARFAX | BC LOCAL",
@@ -361,17 +365,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Mitsubishi RVR ES | CLEAN CARFAX | (Rates from 0.90% Financing)",
-      "vin": "JA4AHUAU0MU604095",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/aa16df944c0f.html",
-      "year": 2021,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 17999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Porsche Macan S | AWD | PANOROOF | BC LOCAL | CLEAN CARFAX",
       "vin": "WP1AB2A57MLB32499",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/75e96261fc15.html",
@@ -390,7 +383,7 @@
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 49297.0,
+      "price": 47888.0,
       "price_currency": "CAD"
     },
     {
@@ -416,17 +409,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 GMC Terrain DENAIL | AWD | $0 CLAIM CARFAX | 1 OWNER | 360 CAM",
-      "vin": "3GKALXEV2NL201681",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/134a84b55a34.html",
-      "year": 2022,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 29999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Honda Civic Sedan Touring",
       "vin": "2HGFE1F91NH007096",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/f7b1cd681432.html",
@@ -449,17 +431,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Hyundai Elantra N LINE | CLEAN CARFAX | BC LOCAL | 1 OWNER | BOSE",
-      "vin": "KMHLR4AF0NU343416",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/b8c9b7cbb15b.html",
-      "year": 2022,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 17697.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Jeep Wagoneer 4WD Series III | 4x4 | V8 | CLEAN CARFAX | BC LOCAL",
       "vin": "1C4SJVDT4NS179887",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/f7366499b904.html",
@@ -478,7 +449,18 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 39561.0,
+      "price": 38888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Kia Soul EX | CLEAN CARFAX | LANE KEEP | BLIND SPOT WARNING | BACKUP CAM | HEATED STEERING",
+      "vin": "KNDJ33AU5N7160288",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/4bd0a3e6a075.html",
+      "year": 2022,
+      "make": "Kia",
+      "model": "Soul",
+      "condition": "used",
+      "price": 20888.0,
       "price_currency": "CAD"
     },
     {
@@ -489,28 +471,6 @@
       "make": "Lincoln",
       "model": "Aviator",
       "condition": "used"
-    },
-    {
-      "name": "2022 Mitsubishi Mirage SE | CLEAN CARFAX (Rates from 0.90% Financing)",
-      "vin": "ML32AUHJ0NH006869",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/8fd535a892d0.html",
-      "year": 2022,
-      "make": "Mitsubishi",
-      "model": "Mirage",
-      "condition": "used",
-      "price": 14999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mitsubishi Outlander LE Premium | S-AWC | (Rates from 0.90% Financing)",
-      "vin": "JA4J4UA81NZ617537",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/a4007b9e7fe2.html",
-      "year": 2022,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 25214.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2022 Mitsubishi Outlander LE | PANOROOF | ADAPTIVE CRUISE | 360 CAM | NAVI",
@@ -524,6 +484,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Mitsubishi Outlander ES | S-AWC | CLEAN CARFAX | BC LOCAL | 7 SEATER",
+      "vin": "JA4J4TA8XNZ605607",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/0c35020fcb28.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 22872.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Mitsubishi Outlander SE | S-AWC | BC LOCAL | (Rates from 0.90% Financing) | BACKUP CAM | HEATED SEATS",
+      "vin": "JA4J4UA80NZ620364",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/7282abab8361.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 25991.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Nissan Pathfinder PLATINUM | 4WD | V6 | 1 OWNER | BC LOCAL | 7 SEATS",
       "vin": "5N1DR3DF2NC216974",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/66fca27943bf.html",
@@ -531,7 +513,18 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 34499.0,
+      "price": 32887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Tesla Model 3 SR+ | GLASS RECORD CARFAX | BC LOCAL",
+      "vin": "5YJ3E1EA5NF333275",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/48e9f03f6629.html",
+      "year": 2022,
+      "make": "Tesla",
+      "model": "Model 3",
+      "condition": "used",
+      "price": 33321.0,
       "price_currency": "CAD"
     },
     {
@@ -557,23 +550,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota RAV4",
+      "name": "2022 Toyota RAV4 XLE | AWD | SUNROOF | ADAPTIVE CRUISE | LANE KEEP",
       "vin": "2T3R1RFV0NC261063",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/12cefe989b44.html",
       "year": 2022,
       "make": "Toyota",
       "model": "RAV4",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Toyota Tacoma Double Cab TRD 4x4 OFFROAD | V6 | BC LOCAL | 360 CAMERA",
-      "vin": "3TYCZ5AN5NT066773",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/d17d884ef343.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "Tacoma",
       "condition": "used",
-      "price": 45672.0,
+      "price": 28889.0,
       "price_currency": "CAD"
     },
     {
@@ -599,6 +583,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Ford F-150 Lightning XLT | AWD | CLEAN CARFAX | BC LOCAL | ADAPTIVE CRUISE | LANE KEEP | 360 CAM",
+      "vin": "1FT6W1EV1PWG21211",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/5a10e63ae955.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150 Lightning",
+      "condition": "used",
+      "price": 58888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 Tremor | V6 | 4 x 4 | CLEAN CARFAX",
+      "vin": "1FTEW1E8XPFC40477",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/0517a2b6c714.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 59872.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Honda Civic Sedan EX | SUNROOF | ADAPTIVE CRUISE | LANE KEEP",
       "vin": "2HGFE2F3XPH111381",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/35c1df4065c7.html",
@@ -610,25 +616,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Honda Civic Sedan LX | BC LOCAL | ADAPTIVE CRUISE | LANE KEEP ASSIST",
-      "vin": "2HGFE2F29PH100315",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/d571fa83d94c.html",
-      "year": 2023,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 24999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee L SUMMIT L | V8 | 4x4 | CLEAN CARFAX | BC LOCAL",
-      "vin": "1C4RJKET7P8707742",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/749900bd799b.html",
+      "name": "2023 Jeep Wrangler Rubicon | 4x4 | AWD | CLEAN CARFAX | BC LOCAL",
+      "vin": "1C4HJXCG0PW519896",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/e0c3c7574aae.html",
       "year": 2023,
       "make": "Jeep",
-      "model": "Grand Cherokee L",
+      "model": "Wrangler",
       "condition": "used",
-      "price": 46872.0,
+      "price": 43888.0,
       "price_currency": "CAD"
     },
     {
@@ -674,14 +669,14 @@
       "condition": "used"
     },
     {
-      "name": "2023 Mitsubishi RVR ES | CLEAN CARFAX (Rates from 0.90% Financing)",
-      "vin": "JA4AHUAU3PU604872",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/85fa94370b6e.html",
+      "name": "2023 Mitsubishi Outlander GT | S-AWC | GLASS CARFAX | BC LOCAL | (Rates from 0.90% Financing) | 360 CAM",
+      "vin": "JA4J4VA84PZ619615",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/07f350559b67.html",
       "year": 2023,
       "make": "Mitsubishi",
-      "model": "RVR",
+      "model": "Outlander",
       "condition": "used",
-      "price": 18231.0,
+      "price": 33497.0,
       "price_currency": "CAD"
     },
     {
@@ -692,18 +687,7 @@
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 19698.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mitsubishi RVR ES | AWC | BC LOCAL | (Rates from 0.90% Financing)",
-      "vin": "JA4AJUAU1PU605006",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/4690a54b3df3.html",
-      "year": 2023,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 19791.0,
+      "price": 17988.0,
       "price_currency": "CAD"
     },
     {
@@ -715,17 +699,6 @@
       "model": "Altima",
       "condition": "used",
       "price": 21297.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Kicks SV | $0 CLAIM CARFAX | 1 OWNER | BC LOCAL",
-      "vin": "3N1CP5CV6PL497181",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/0f62bfd2fc5e.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
@@ -762,14 +735,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford F-150 XLT",
-      "vin": "1FTEW3LP1RKD09119",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/b868f88913ab.html",
+      "name": "2024 Ford Edge SE | AWD | $0 CLAIM CARFAX | BC LOCAL | BACKUP CAMERA | BLIND SPOT WARNING",
+      "vin": "2FMPK4G90RBB03320",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/ba1983d93e18.html",
       "year": 2024,
       "make": "Ford",
-      "model": "F-150",
+      "model": "Edge",
       "condition": "used",
-      "price": 48597.0,
+      "price": 25999.0,
       "price_currency": "CAD"
     },
     {
@@ -806,37 +779,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Lexus NX NX250 | AWD | CLEAN CARFAX | ADAPTIVE CRUISE",
-      "vin": "2T2ADCEZ6RC005056",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/358ff4b7d3ac.html",
-      "year": 2024,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "used",
-      "price": 38999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Eclipse Cross SE S-AWC CLEAN CARFAX (Rates from 0.90% Financing)",
-      "vin": "JA4ATVAAXRZ601080",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/20f70561da86.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 24999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Eclipse Cross SE",
-      "vin": "JA4ATVAA3RZ614978",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/81313edd68cb.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used"
-    },
-    {
       "name": "2024 Mitsubishi Mirage GT | BC LOCAL | (Rates from 0.90% Financing)",
       "vin": "ML32AWHJ4RH015253",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/ecde59ec2914.html",
@@ -848,14 +790,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi Mirage ES",
-      "vin": "ML32AUHJ5RH039758",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/3c5466a4fd49.html",
+      "name": "2024 Mitsubishi Outlander PHEV GT NOIR | S-AWC (Rates from 0.90% Financing)",
+      "vin": "JA4T5WA97RZ629577",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/323f0521b130.html",
       "year": 2024,
       "make": "Mitsubishi",
-      "model": "Mirage",
+      "model": "Outlander PHEV",
       "condition": "used",
-      "price": 16499.0,
+      "price": 39488.0,
       "price_currency": "CAD"
     },
     {
@@ -881,14 +823,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi Outlander GT NOIR | S-AWC (Rates from 0.90% Financing)",
-      "vin": "JA4T5WA97RZ629577",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1720e352d573.html",
+      "name": "2024 Mitsubishi Outlander PHEV SEL | S-AWC | BC LOCAL | 1 OWNER | (Rates from 0.90% Financing) | PANOROOF | 360 CAM | NAVI",
+      "vin": "JA4T5VA93RZ627965",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/39d63f8c3c66.html",
       "year": 2024,
       "make": "Mitsubishi",
-      "model": "Outlander",
+      "model": "Outlander PHEV",
       "condition": "used",
-      "price": 42387.0,
+      "price": 34497.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi Outlander PHEV ES | S-AWC | CLEAN CARFAX | BC LOCAL | (Rates from 0.90% Financing) | ADAPTIVE CRUISE",
+      "vin": "JA4T5UA94RZ622400",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/5c38669b0aea.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "used",
+      "price": 34872.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi Outlander PHEV PHEV NOIR | S-AWC | CLEAN CARFAX | BC LOCAL | (Rates from 0.90% Financing)",
+      "vin": "JA4T5WA90RZ628254",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/258e52a2d750.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV PHEV",
+      "condition": "used",
+      "price": 43441.0,
       "price_currency": "CAD"
     },
     {
@@ -899,18 +863,7 @@
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 31499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Outlander GT | S-AWC | BC LOCAL (Rates from 0.90% Financing)",
-      "vin": "JA4J4WA85RZ633869",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/996613787067.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 36999.0,
+      "price": 27555.0,
       "price_currency": "CAD"
     },
     {
@@ -936,25 +889,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi Outlander GT | S-AWC | BC LOCAL (Rates from 0.90% Financing)",
-      "vin": "JA4J4WA88RZ601305",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/ba2ab3a7c7d7.html",
+      "name": "2024 Mitsubishi Outlander SEL | S-AWC | BC LOCAL | 1 OWNER | (Rates from 0.90% Financing) | PANOROOF | ADAPTIVE CRUISE",
+      "vin": "JA4J4VA80RZ620053",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/fdef468917aa.html",
       "year": 2024,
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 33999.0,
+      "price": 30999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi Outlander GT NOIR | S-AWC (Rates from 0.90% Financing)",
-      "vin": "JA4T5WA99RZ630357",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/4ac35e0d7921.html",
+      "name": "2024 Mitsubishi Outlander GT | S-AWC | PANOROOF | CLEAN CARFAX | BC LOCAL | 1 OWNER | (Rates from 0.90% Financing)",
+      "vin": "JA4T5WA94RZ625910",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/c03bec5e81f6.html",
       "year": 2024,
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 44999.0,
+      "price": 41321.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi Outlander GT-P | S-AWC | BC LOCAL | (Rates from 0.90% Financing) | PANOROOF | 360 CAM | LANE KEEP",
+      "vin": "JA4J4WA84RZ626704",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/03aa1b276a71.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
@@ -980,6 +944,26 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Subaru Crosstrek TOURING | AWD | CLEAN CARFAX | BC LOCAL | 1 OWNER",
+      "vin": "JF2GUADCXR8218248",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/7b0535f6f2b9.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Volkswagen Jetta Sedan Comfortline | BC LOCAL",
+      "vin": "3VWSM7BU0RM018513",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/498ccace9708.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 25979.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION | 1 OWNER",
       "vin": "3VV8B7AX4RM168222",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/a7873c9bf943.html",
@@ -988,6 +972,59 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 29123.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Buick Encore GX Sport Touring",
+      "vin": "KL4AMESL8SB042558",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/8ad43f8c8e6d.html",
+      "year": 2025,
+      "make": "Buick",
+      "model": "Encore GX",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Chrysler Pacifica Select | SMALL CLAIM UNDER $2000 CARFAX | BC LOCAL | 7 SEATER",
+      "vin": "2C4RC1BG5SR596262",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/b72e8ce0bc1b.html",
+      "year": 2025,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "used",
+      "price": 40499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Explorer ST-Line | AWD | BC LOCAL | PANOROOF | ADAPTIVE CRUISE | LANE KEEP | 6 SEAT | 360 CAM",
+      "vin": "1FMUK8KH9SGA59650",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/de620b8e8ebc.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "used",
+      "price": 48497.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Mustang Mach-E PREMIUM | AWD | CLEAN CARFAX | ADAPTIVE CRUISE | LANE KEEP | 360 CAM | 388KM RANGE",
+      "vin": "3FMTK3SU8SMA50049",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/084ae5b29b4a.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "used",
+      "price": 47988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai Elantra Preferred | SMALL CLAIM UNDER $2000 CARFAX | BC LOCAL | 1 OWNER",
+      "vin": "KMHLM4DG1SU035511",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1056c2f0a022.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 21497.0,
       "price_currency": "CAD"
     },
     {
@@ -1013,6 +1050,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Mazda CX-70 PHEV GT | AWD | SMALL CLAIM CARFAX | PANOROOF | ADAPTIVE CRUISE | BOSE SOUND | 360 CAM | NAVI",
+      "vin": "JM3KJDHAXS1124954",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1dffd56a8f81.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "CX-70 PHEV",
+      "condition": "used",
+      "price": 45999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Mazda Mazda3 Sport GS AWD | CLEAN CARFAX | SUNROOF | ADAPTIVE CRUISE",
       "vin": "JM1BPBLM8S1785959",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/5cdb2f3e27e6.html",
@@ -1024,17 +1072,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi Eclipse Cross ES SAWC | CLEAN CARFAX(Rates from 0.90% Financing)",
-      "vin": "JA4ATUAA8SZ606102",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/c457fc020af1.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Eclipse Cross",
-      "condition": "used",
-      "price": 23999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mitsubishi Outlander PHEV SE S-AWC CLEAN CARFAX (Rates from 0.90% Financing)",
       "vin": "JA4T5VA9XSZ605208",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/087c3d61f1e1.html",
@@ -1042,7 +1079,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 39499.0,
+      "price": 37112.0,
       "price_currency": "CAD"
     },
     {
@@ -1053,18 +1090,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 37999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mitsubishi Outlander PHEV GT SAWC | CLEAN CARFAX(Rates from 0.90% Financing)",
-      "vin": "JA4T5WA95SZ612797",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/de4ff29c9808.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "used",
-      "price": 42497.0,
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
@@ -1110,6 +1136,17 @@
       "condition": "used"
     },
     {
+      "name": "2025 Mitsubishi Outlander PHEV GT | S-AWC | CLEAN CARFAX | BC LOCAL | 1 OWNER | (Rates from 0.90% Financing) | PANOROOF",
+      "vin": "JA4T5WA90SZ628678",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/cbbbc52c0fcf.html",
+      "year": 2025,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "used",
+      "price": 49999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Mitsubishi Outlander ES S-AWC CLEAN CARFAX (Rates from 0.90% Financing)",
       "vin": "JA4J4UA82SZ626873",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/2945cfb5e671.html",
@@ -1132,17 +1169,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi RVR SEL | AWC | BC LOCAL (Rates from 0.90% Financing)",
-      "vin": "JA4AJVAW8SU602815",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/eafc59d52099.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 27797.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Nissan Kicks SR AWD | GLASS RECORD CARFAX | BC LOCAL | 1 OWNER",
       "vin": "3N8AP6DD7SL401572",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/4f423aa81236.html",
@@ -1154,6 +1180,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Toyota Camry SE HYBRID | BC LOCAL | 1 OWNER",
+      "vin": "4T1DAACK2SU119905",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/72b92be18d47.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "used",
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Corolla LE | CLEAN CARFAX | BC LOCAL",
+      "vin": "5YFB4MDE7SP313467",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1596816d5088.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volvo XC60 B5 ULTRA | AWD | $0 CLAIM CARFAX | 1 OWNER | PANOROOF | 360 CAM | NAVI | harman/kardon",
+      "vin": "LYVM12RM7SB009980",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/e91c61d46823.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 49321.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Trailblazer LT | AWD | CLEAN CARFAX | BC LOCAL | BACKUP CAMERA",
       "vin": "KL79MRSL8TB114843",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/2a3b00a753af.html",
@@ -1162,6 +1221,17 @@
       "model": "Trailblazer",
       "condition": "used",
       "price": 27499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Maverick Lobo Standard | AWD | CLEAN CARFAX | BC LOCAL",
+      "vin": "3FTCW8TA6TRA71125",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1790c1dff1e6.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Maverick",
+      "condition": "used",
+      "price": 41999.0,
       "price_currency": "CAD"
     },
     {
@@ -1228,17 +1298,6 @@
       "model": "Eclipse Cross",
       "condition": "used",
       "price": 33797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mitsubishi Outlander PHEV ES | S-AWC | 1 OWNER (Rates from 0.90% Financing)",
-      "vin": "JA4T5UA91TZ608123",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/b4156ea9c13b.html",
-      "year": 2026,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "used",
-      "price": 41872.0,
       "price_currency": "CAD"
     },
     {
@@ -2658,17 +2717,6 @@
       "model": "Rogue",
       "condition": "used",
       "price": 28350.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Taos COMFORTLINE | AWD | CLEAN CARFAX | BC LOCAL",
-      "vin": "3VVUC7B27TM011788",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/f62efc028caf.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 29299.0,
       "price_currency": "CAD"
     },
     {
