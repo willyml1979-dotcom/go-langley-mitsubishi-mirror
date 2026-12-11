@@ -1,7 +1,7 @@
 {
   "dealership": "Go Langley Mitsubishi",
-  "generated_at": "2026-12-10T06:14:29",
-  "vehicle_count": 265,
+  "generated_at": "2026-12-11T01:47:30",
+  "vehicle_count": 264,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -409,14 +409,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Honda Civic Sedan Touring",
+      "name": "2022 Honda Civic Sedan TOURING | CLEAN CARFAX | BC LOCAL | WINTER TIRES | SUNROOF | ADAPTIVE CRUISE | LANE KEEP",
       "vin": "2HGFE1F91NH007096",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/f7b1cd681432.html",
       "year": 2022,
       "make": "Honda",
       "model": "Civic",
       "condition": "used",
-      "price": 23999.0,
+      "price": 23376.0,
       "price_currency": "CAD"
     },
     {
@@ -440,6 +440,15 @@
       "condition": "used",
       "price": 44672.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Jeep Wagoneer 4WD Series III",
+      "vin": "1C4SJVDT7NS177776",
+      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/5ea11257373d.html",
+      "year": 2022,
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "condition": "used"
     },
     {
       "name": "2022 Jeep Wrangler RARE 3.0L EcoDiesel V6 | 4x4 | BC LOCAL | 1 OWNER",
@@ -480,7 +489,7 @@
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 23672.0,
+      "price": 22944.0,
       "price_currency": "CAD"
     },
     {
@@ -535,7 +544,7 @@
       "make": "Toyota",
       "model": "Highlander",
       "condition": "used",
-      "price": 42297.0,
+      "price": 41521.0,
       "price_currency": "CAD"
     },
     {
@@ -561,14 +570,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Equinox RS",
+      "name": "2023 Chevrolet Equinox RS AWD | $0 CLAIM CARFAX | LANE KEEP | BACKUP CAM",
       "vin": "3GNAXWEGXPS149535",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/af992c4b6b12.html",
       "year": 2023,
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 26872.0,
+      "price": 25872.0,
       "price_currency": "CAD"
     },
     {
@@ -627,14 +636,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda CX-30 GT Turbo",
+      "name": "2023 Mazda CX-30 GT Turbo AWD | SUNROOF | $0 CLAIM CARFAX | 360 CAM",
       "vin": "3MVDMBDY3PM549084",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/268bab499e6f.html",
       "year": 2023,
       "make": "Mazda",
       "model": "CX-30",
       "condition": "used",
-      "price": 30499.0,
+      "price": 29697.0,
       "price_currency": "CAD"
     },
     {
@@ -656,17 +665,19 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 36597.0,
+      "price": 35788.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mitsubishi Outlander PHEV LE",
+      "name": "2023 Mitsubishi Outlander PHEV LE | S-AWC | 1 OWNER (Rates from 0.90% Financing)",
       "vin": "JA4T5UA98PZ607525",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/09b0588567e0.html",
       "year": 2023,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
-      "condition": "used"
+      "condition": "used",
+      "price": 37321.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2023 Mitsubishi Outlander GT | S-AWC | GLASS CARFAX | BC LOCAL | (Rates from 0.90% Financing) | 360 CAM",
@@ -702,14 +713,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 Classic Crew Cab Warlock",
+      "name": "2023 RAM 1500 Classic Crew Cab HEMI 5.7L | 4X4 | BC LOCAL | NAVI | BACKUP CAMERA",
       "vin": "1C6RR7LT1PS590548",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/72754b9f8613.html",
       "year": 2023,
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 42672.0,
+      "price": 41699.0,
       "price_currency": "CAD"
     },
     {
@@ -720,7 +731,7 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 35297.0,
+      "price": 33898.0,
       "price_currency": "CAD"
     },
     {
@@ -753,7 +764,7 @@
       "make": "Ford",
       "model": "Mustang",
       "condition": "used",
-      "price": 33497.0,
+      "price": 33488.0,
       "price_currency": "CAD"
     },
     {
@@ -764,7 +775,7 @@
       "make": "GMC",
       "model": "Canyon",
       "condition": "used",
-      "price": 54999.0,
+      "price": 53888.0,
       "price_currency": "CAD"
     },
     {
@@ -786,18 +797,7 @@
       "make": "Mitsubishi",
       "model": "Mirage",
       "condition": "used",
-      "price": 18999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Outlander PHEV GT NOIR | S-AWC (Rates from 0.90% Financing)",
-      "vin": "JA4T5WA97RZ629577",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/323f0521b130.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander PHEV",
-      "condition": "used",
-      "price": 39488.0,
+      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
@@ -808,7 +808,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 37672.0,
+      "price": 36978.0,
       "price_currency": "CAD"
     },
     {
@@ -819,7 +819,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 31999.0,
+      "price": 30888.0,
       "price_currency": "CAD"
     },
     {
@@ -1006,17 +1006,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Mustang Mach-E PREMIUM | AWD | CLEAN CARFAX | ADAPTIVE CRUISE | LANE KEEP | 360 CAM | 388KM RANGE",
-      "vin": "3FMTK3SU8SMA50049",
-      "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/084ae5b29b4a.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "used",
-      "price": 47988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Elantra Preferred | SMALL CLAIM UNDER $2000 CARFAX | BC LOCAL | 1 OWNER",
       "vin": "KMHLM4DG1SU035511",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/1056c2f0a022.html",
@@ -1039,14 +1028,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-5 GT",
+      "name": "2025 Mazda CX-5 GT | CLEAN CARFAX | BC LOCAL | ADAPTIVE CRUISE | LANE KEEP | NAVI | BOSE SOUND",
       "vin": "JM3KFBDM1S0761193",
       "url": "https://willyml1979-dotcom.github.io/go-langley-mitsubishi-mirror/used/09579ed7aaa7.html",
       "year": 2025,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 36321.0,
+      "price": 35488.0,
       "price_currency": "CAD"
     },
     {
